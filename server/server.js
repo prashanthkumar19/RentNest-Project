@@ -13,10 +13,11 @@ const TenantRequest = require("./models/TenantRequest");
 
 const app = express();
 const httpServer = http.createServer(app);
-
 const allowedOrigins = [
     "http://localhost:5173",
-    "https://rent-nest-project.vercel.app"
+    "https://rent-nest-project.vercel.app",
+    "https://rent-nest-project-git-main-prashanthkumar19.vercel.app",
+    "https://rent-nest-project-luyorurbk-prashanthkumar19.vercel.app"
 ];
 
 const io = new Server(httpServer, {
