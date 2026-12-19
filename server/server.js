@@ -14,9 +14,14 @@ const TenantRequest = require("./models/TenantRequest");
 const app = express();
 const httpServer = http.createServer(app);
 
+const allowedOrigins = [
+    "http://localhost:5173",
+    "https://rent-nest-project.vercel.app"
+];
+
 const io = new Server(httpServer, {
     cors: {
-        origin: "https://v1gfd8wd-5173.inc1.devtunnels.ms/",
+        origin: allowedOrigins,
         methods: ["GET", "POST", "PATCH"],
         credentials: true
     }
@@ -25,7 +30,7 @@ const io = new Server(httpServer, {
 app.set("io", io);
 
 app.use(cors({
-    origin: "http://localhost:5173",
+    origin: allowedOrigins,
     credentials: true
 }));
 
