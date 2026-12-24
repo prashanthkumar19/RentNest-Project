@@ -7,7 +7,8 @@ import './App.css'
 import './styles/rentnest-professional-ui.css'
 import AdvancedFilterMenu from './components/AdvancedFilterMenu'
 
-const API = 'http://localhost:5000'
+// Use the deployed backend URL in Vercel and localhost during local development.
+const API = (import.meta.env.VITE_API_URL || 'http://localhost:5000').replace(/\/+$/, '')
 
 const demoProperties = [
   {
@@ -887,6 +888,71 @@ const fetchAdminData = async () => {
       setAdminActionLoading(false)
     }
   }
+    // ADMIN: APPROVE ALL ELIGIBLE PROPERTIES
+  const handleApproveAll = async () => {
+    const eligibleProperties = pendingProperties.filter(
+      property =>
+        property.owner?.ownerVerificationStatus === 'Approved'
+    )
+
+    if (eligibleProperties.length === 0) {
+      alert('No eligible properties to approve.')
+      return
+    }
+
+    const confirmed = window.confirm(
+      `Are you sure you want to approve all ${eligibleProperties.length} eligible properties?`
+    )
+
+    if (!confirmed) return
+
+    setAdminActionLoading(true)
+
+    let successCount = 0
+    let failedCount = 0
+
+    try {
+      for (const property of eligibleProperties) {
+        try {
+          const response = await fetch(
+            `${API}/api/properties/${property._id}/approval`,
+            {
+              method: 'PATCH',
+              headers: {
+                ...authHeaders,
+                'Content-Type': 'application/json'
+              },
+              body: JSON.stringify({
+                approvalStatus: 'Approved',
+                approvalNote: ''
+              })
+            }
+          )
+
+          const data = await response.json()
+
+          if (!response.ok) {
+            throw new Error(data.message || 'Approval failed')
+          }
+
+          successCount++
+        } catch (error) {
+          failedCount++
+        }
+      }
+
+      await fetchAdminData()
+      await fetchProperties()
+
+      alert(
+        `Approved: ${successCount}\nFailed: ${failedCount}`
+      )
+    } catch (error) {
+      alert(error.message)
+    } finally {
+      setAdminActionLoading(false)
+    }
+  }
 
 
   useEffect(() => {
@@ -1110,6 +1176,12 @@ const fetchAdminData = async () => {
     setSelectedProperty(null)
     setWishlistProperties([])
     setShowWishlist(false)
+    setShowEnquiryHistory(false)
+    setShowVisitBookingHistory(false)
+    setShowChat(false)
+    setActiveChat(null)
+    setChatThreads([])
+    setChatMessages([])
     setShowAddForm(false)
     setEditingProperty(null)
     setMessage('')
@@ -1473,6 +1545,18 @@ const fetchAdminData = async () => {
 
  
 
+  // Avoid briefly showing the login page while a saved session is being validated.
+  if (sessionLoading) {
+    return (
+      <div className="session-loading-screen" role="status" aria-live="polite">
+        <div className="session-loading-card">
+          <span className="session-loading-spinner" aria-hidden="true" />
+          <p>Checking your RentNest session...</p>
+        </div>
+      </div>
+    )
+  }
+
   // LOGIN AND REGISTER PAGE
   if (!user) {
     return (
@@ -1711,7 +1795,22 @@ if (user.role === 'admin') {
         </section>
 
         <section className="admin-section">
-          <h3>Property Approval Requests</h3>
+<div className="admin-section-header">
+  <h3>Property Approval Requests</h3>
+
+  {pendingProperties.some(
+    property => property.owner?.ownerVerificationStatus === 'Approved'
+  ) && (
+    <button
+      type="button"
+      className="approve-all-btn"
+      disabled={adminActionLoading}
+      onClick={handleApproveAll}
+    >
+      {adminActionLoading ? 'Approving...' : 'Approve All'}
+    </button>
+  )}
+</div>
           {pendingProperties.length === 0 ? (
             <p>No pending property requests.</p>
           ) : (

@@ -1,0 +1,2 @@
+mongodb+srv://paniprashanthkumar2006_db_user:u4au6FJfdJo07WK1@rentnestdb.ptokjxe.mongodb.net/
+

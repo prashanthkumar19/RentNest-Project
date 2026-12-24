@@ -1519,505 +1519,165 @@ background: transparent !important;
   opacity: 1 !important;
   visibility: visible !important;
 }
-/* OWNER DASHBOARD — full-width dark professional layout */
-.dashboard:has(.owner-dashboard-hero){width:100%;min-height:100vh;max-width:none;margin:0;padding:0 0 48px;background:radial-gradient(ellipse at 12% 0%,rgba(91,73,210,.24),transparent 34%),radial-gradient(ellipse at 92% 12%,rgba(37,99,235,.2),transparent 32%),linear-gradient(145deg,#080f20 0%,#101a33 52%,#171b3d 100%);color:#edf2ff;}
-.dashboard:has(.owner-dashboard-hero) .navbar{width:100%;max-width:none;margin:0;padding:15px clamp(18px,4vw,58px);box-sizing:border-box;background:rgba(7,13,29,.88);border-bottom:1px solid rgba(148,163,184,.18);backdrop-filter:blur(16px);}
-.owner-dashboard-hero{width:min(1500px,94%);margin:30px auto 24px;padding:clamp(22px,3vw,38px);box-sizing:border-box;border:1px solid rgba(148,163,184,.2);border-radius:24px;background:linear-gradient(115deg,rgba(30,41,82,.96),rgba(36,37,91,.86) 55%,rgba(22,53,91,.88));box-shadow:0 22px 55px rgba(0,0,0,.24);}
-.owner-dashboard-welcome .owner-kicker{font-size:11px;letter-spacing:2px;font-weight:800;color:#a5b4fc;}
-.owner-dashboard-welcome h1{margin:10px 0 7px;color:#fff;font-size:clamp(25px,3vw,36px);letter-spacing:-.7px;}
-.owner-dashboard-welcome p{margin:0;color:#cbd5e1;font-size:15px;}
-.owner-quick-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;}
-.owner-quick-links a,.owner-quick-links button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid rgba(191,219,254,.28);border-radius:11px;padding:10px 15px;background:rgba(255,255,255,.09);color:#fff;font-weight:700;font-size:13px;cursor:pointer;}
-.owner-quick-links button{background:linear-gradient(120deg,#6366f1,#8b5cf6);border:0;}
-.owner-overview-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px;}
-.owner-overview-grid article{padding:18px;border-radius:16px;background:rgba(7,14,33,.48);border:1px solid rgba(165,180,252,.18);}
-.owner-overview-grid span{display:block;color:#b8c5df;font-size:12px;font-weight:650;}
-.owner-overview-grid strong{display:block;margin-top:8px;color:#fff;font-size:30px;line-height:1.1;}
-.dashboard:has(.owner-dashboard-hero) .owner-requests-section,.dashboard:has(.owner-dashboard-hero) .owner-profile-section,.dashboard:has(.owner-dashboard-hero) .owner-properties-section{width:min(1500px,94%);max-width:none;margin:22px auto;padding:clamp(18px,2.5vw,30px);box-sizing:border-box;background:rgba(16,27,51,.94);color:#e8eefc;border:1px solid rgba(148,163,184,.2);border-radius:22px;box-shadow:0 18px 45px rgba(0,0,0,.2);}
-.dashboard:has(.owner-dashboard-hero) .owner-requests-heading h2,.dashboard:has(.owner-dashboard-hero) .owner-profile-heading h2,.dashboard:has(.owner-dashboard-hero) .rn-properties-heading h2{color:#fff;}
-.dashboard:has(.owner-dashboard-hero) .owner-requests-heading p,.dashboard:has(.owner-dashboard-hero) .owner-profile-heading p,.dashboard:has(.owner-dashboard-hero) .rn-properties-heading p{color:#aebbd2;}
-.dashboard:has(.owner-dashboard-hero) .owner-message-tabs{background:#0b1429;border:1px solid rgba(148,163,184,.15);}
-.dashboard:has(.owner-dashboard-hero) .owner-message-tabs button{color:#bdc9df;}
-.dashboard:has(.owner-dashboard-hero) .owner-message-tabs button.active{background:linear-gradient(120deg,#4f46e5,#7c3aed);color:#fff;box-shadow:none;}
-.dashboard:has(.owner-dashboard-hero) .owner-request-card{background:#172440;color:#e8eefc;border:1px solid rgba(148,163,184,.2);}
-.dashboard:has(.owner-dashboard-hero) .owner-request-card p,.dashboard:has(.owner-dashboard-hero) .owner-request-card h3{color:#e8eefc;}
-.dashboard:has(.owner-dashboard-hero) .owner-request-filters button{background:#202f4e;color:#dbeafe;border:1px solid rgba(148,163,184,.2);}
-.dashboard:has(.owner-dashboard-hero) .owner-no-requests{padding:28px;text-align:center;color:#b8c5df;background:#111d35;border-radius:14px;}
-.dashboard:has(.owner-dashboard-hero) .owner-profile-form label{color:#dce6f8;}
-.dashboard:has(.owner-dashboard-hero) .owner-profile-form input,.dashboard:has(.owner-dashboard-hero) .owner-request-actions input{background:#0b1429;color:#fff;border:1px solid #344563;}
-.dashboard:has(.owner-dashboard-hero) .owner-properties-section .property-card{background:#172440;color:#f8fafc;border:1px solid rgba(148,163,184,.2);}
-.dashboard:has(.owner-dashboard-hero) .owner-properties-section .property-info{color:#f8fafc;}
-@media(max-width:800px){.owner-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.owner-dashboard-hero{margin-top:18px;}}
-@media(max-width:520px){.owner-overview-grid{gap:9px;}.owner-overview-grid article{padding:13px;}.owner-overview-grid strong{font-size:25px;}.owner-quick-links a,.owner-quick-links button{flex:1;}.dashboard:has(.owner-dashboard-hero) .navbar{align-items:flex-start;gap:10px;flex-wrap:wrap;}}
-
-/* OWNER DASHBOARD - TEXT VISIBILITY FIX */
-.owner-requests-section,
-.owner-requests-section * {
-  color: #f8fafc !important;
-}
-
-.owner-requests-section p,
-.owner-requests-section small,
-.owner-requests-section span {
-  color: #cbd5e1 !important;
-}
-
-.owner-requests-section h1,
-.owner-requests-section h2,
-.owner-requests-section h3,
-.owner-requests-section strong {
-  color: #ffffff !important;
-}
-
-.owner-requests-section button {
-  color: #ffffff !important;
-}
-
-.owner-request-card {
-  background: #1e293b !important;
-  border: 1px solid #475569 !important;
-}
-
-.owner-request-card p,
-.owner-request-card span {
-  color: #e2e8f0 !important;
-}
-
-/* PROPERTY CARD TEXT VISIBILITY FIX */
-.property-card h2,
-.property-card h3,
-.property-card h4,
-.property-card .property-title {
-  color: #ffffff !important;
-  font-weight: 700 !important;
-}
-
-.property-card p,
-.property-card span,
-.property-card .property-location,
-.property-card .property-description {
-  color: #e2e8f0 !important;
-}
-
-.property-card .property-price {
-  color: #60a5fa !important;
-  font-weight: 700 !important;
-}
-
-/* PROPERTY AVAILABILITY TEXT FIX */
-.property-card label,
-.property-card .availability-label,
-.property-card select,
-.property-card option {
-  color: #ffffff !important;
-}
-
-.property-card select {
-  background-color: #263653 !important;
-  border: 1px solid #64748b !important;
-}
-
-.property-card option {
-  background-color: #263653 !important;
-  color: #ffffff !important;
-}
 
 /* =========================================
-   RENTNEST - TENANT / USER TEXT VISIBILITY
+   RENTNEST FINAL UI FIXES
+   These overrides intentionally come last so they win over older duplicate rules.
 ========================================= */
 
-/* Tenant page headings and general text */
-.tenant-dashboard,
-.tenant-dashboard h1,
-.tenant-dashboard h2,
-.tenant-dashboard h3,
-.tenant-dashboard h4,
-.tenant-dashboard label,
-.tenant-dashboard strong {
-  color: #ffffff !important;
-}
-
-.tenant-dashboard p,
-.tenant-dashboard span,
-.tenant-dashboard small {
-  color: #dbeafe !important;
-}
-
-/* Property cards */
-.tenant-dashboard .property-card,
-.tenant-dashboard .property-card-container {
-  background: #17243e !important;
-  color: #ffffff !important;
-}
-
-.tenant-dashboard .property-card h2,
-.tenant-dashboard .property-card h3,
-.tenant-dashboard .property-card h4,
-.tenant-dashboard .property-info h3 {
-  color: #ffffff !important;
-}
-
-.tenant-dashboard .property-card p,
-.tenant-dashboard .property-info p {
-  color: #e2e8f0 !important;
-}
-
-.tenant-dashboard .property-card .rent,
-.tenant-dashboard .property-info .rent {
-  color: #38bdf8 !important;
-}
-
-/* Availability and other labels */
-.tenant-dashboard .property-card label,
-.tenant-dashboard .property-card select,
-.tenant-dashboard .property-card option {
-  color: #ffffff !important;
-}
-
-.tenant-dashboard .property-card select {
-  background: #263653 !important;
-}
-
-/* Filter section */
-.tenant-dashboard .filter-container,
-.tenant-dashboard .filter-container h3,
-.tenant-dashboard .filter-group label,
-.tenant-dashboard .filter-results {
-  color: #ffffff !important;
-}
-
-/* Wishlist and history sections */
-.tenant-dashboard .tenant-wishlist-section,
-.tenant-dashboard .tenant-history-item {
-  background: #17243e !important;
-  color: #ffffff !important;
-}
-
-.tenant-dashboard .tenant-wishlist-section h2,
-.tenant-dashboard .tenant-wishlist-section h3,
-.tenant-dashboard .tenant-history-item h3 {
-  color: #ffffff !important;
-}
-
-.tenant-dashboard .tenant-wishlist-section p,
-.tenant-dashboard .tenant-history-item p {
-  color: #dbeafe !important;
-}
-
-/* Input placeholders */
-.tenant-dashboard input::placeholder,
-.tenant-dashboard textarea::placeholder {
-  color: #94a3b8 !important;
-}
-
-/* Dropdown visibility */
-.tenant-dashboard select option {
-  background: #17243e !important;
-  color: #ffffff !important;
-}
-/* EXPLORE RENTNEST - TEXT VISIBILITY FIX */
-.rn-tenant-hero h1,
-.rn-tenant-hero h2,
-.rn-tenant-hero h3,
-.rn-tenant-hero p,
-.rn-tenant-hero span,
-.tenant-dashboard h1,
-.tenant-dashboard h2,
-.tenant-dashboard h3,
-.tenant-dashboard p {
-  color: #ffffff !important;
-  opacity: 1 !important;
-  visibility: visible !important;
-}
-
-.rn-tenant-hero h1,
-.rn-tenant-hero h2 {
-  font-weight: 800 !important;
-}
-
-.rn-tenant-hero p {
-  color: #dbeafe !important;
-}
-/* Tenant Welcome Heading */
-.tenant-dashboard h1,
-.tenant-dashboard h2,
-.tenant-dashboard .welcome-heading,
-.tenant-dashboard .dashboard-title {
-  color: #ffffff !important;
-  font-weight: 800 !important;
-}
-/* EXPLORE RENTNEST SECTION COLORS */
-.rn-tenant-hero h1 {
-  color: #38bdf8 !important;
-  font-weight: 900 !important;
-}
-
-.rn-tenant-hero h2 {
-  color: #ffffff !important;
-  font-weight: 800 !important;
-}
-
-.rn-tenant-hero p {
-  color: #cbd5e1 !important;
-  font-weight: 500 !important;
-  opacity: 1 !important;
-}/* RENTNEST - EXPLORE PROPERTIES HEADING */
-.rn-properties-section .rn-properties-heading .rn-section-eyebrow {
-  color: #38bdf8 !important;
-  opacity: 1 !important;
-  visibility: visible !important;
-  font-weight: 800 !important;
-}
-
-.rn-properties-section .rn-properties-heading h2 {
-  color: #ffffff !important;
-  opacity: 1 !important;
-  visibility: visible !important;
-  font-weight: 800 !important;
-}
-
-.rn-properties-section .rn-properties-heading p {
-  color: #cbd5e1 !important;
-  opacity: 1 !important;
-  visibility: visible !important;
-}/* RentNest Heading - Black */
-.tenant-dashboard h1,
-.tenant-dashboard .dashboard-title {
-  color: #000000 !important;
-}
-/* =====================================
-   RENTNEST CHAT - PROFESSIONAL DARK UI
-===================================== */
-
-.rentnest-chat {
-  width: min(1400px, 94%);
-  margin: 30px auto;
-  padding: 25px;
-  box-sizing: border-box;
-  color: #f1f5f9;
-  background: linear-gradient(145deg, #101a30, #172554);
-  border: 1px solid rgba(148, 163, 184, 0.2);
-  border-radius: 20px;
-  box-shadow: 0 18px 45px rgba(0,0,0,.25);
-}
-
-.rentnest-chat .back-to-properties {
-  margin-bottom: 18px;
-  padding: 10px 16px;
-  background: #263653;
-  color: white;
-  border: 1px solid #475569;
-  border-radius: 9px;
-  cursor: pointer;
-}
-
-.rentnest-chat .chat-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid #334155;
-}
-
-.rentnest-chat h2,
-.rentnest-chat h3 {
-  color: #fff;
-}
-
-.rentnest-chat p {
-  color: #cbd5e1;
-}
-
-.rentnest-chat .chat-online {
-  color: #4ade80;
-}
-
-.rentnest-chat .chat-offline {
-  color: #fbbf24;
-}
-
-.rentnest-chat .chat-layout {
+/* Session restore */
+.session-loading-screen {
+  min-height: 100vh;
   display: grid;
-  grid-template-columns: 300px minmax(0, 1fr);
-  min-height: 520px;
-  margin-top: 20px;
-  background: #111c32;
-  border: 1px solid #334155;
-  border-radius: 15px;
-  overflow: hidden;
-}
-
-.rentnest-chat .chat-threads {
-  padding: 16px;
-  border-right: 1px solid #334155;
-  overflow-y: auto;
-}
-
-.rentnest-chat .chat-thread {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-  width: 100%;
-  padding: 14px;
-  margin-bottom: 10px;
-  text-align: left;
-  background: #1e293b;
+  place-items: center;
+  padding: 24px;
+  background: linear-gradient(145deg, #0b1224, #172554);
   color: #f8fafc;
-  border: 1px solid #334155;
-  border-radius: 12px;
-  cursor: pointer;
 }
 
-.rentnest-chat .chat-thread.active {
-  background: #263b61;
-  border-color: #38bdf8;
-}
-
-.rentnest-chat .chat-thread span,
-.rentnest-chat .chat-thread small {
-  color: #cbd5e1;
-}
-
-.rentnest-chat .chat-unread {
-  position: absolute;
-  right: 10px;
-  top: 10px;
-  padding: 3px 8px;
-  color: white;
-  background: #0891b2;
-  border-radius: 20px;
-}
-
-.rentnest-chat .chat-conversation {
+.session-loading-card {
   display: flex;
-  flex-direction: column;
-  min-width: 0;
-  padding: 18px;
-}
-
-.rentnest-chat .chat-conversation-heading {
-  padding-bottom: 12px;
-  border-bottom: 1px solid #334155;
-}
-
-.rentnest-chat .chat-messages {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
+  align-items: center;
   gap: 12px;
-  min-height: 300px;
-  max-height: 450px;
-  padding: 18px 5px;
-  overflow-y: auto;
-}
-
-.rentnest-chat .chat-message {
-  max-width: 75%;
-  padding: 12px 16px;
+  padding: 18px 22px;
+  border: 1px solid rgba(148, 163, 184, .22);
   border-radius: 14px;
-  overflow-wrap: anywhere;
+  background: rgba(15, 23, 42, .78);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, .22);
 }
 
-.rentnest-chat .chat-message p {
-  margin: 0 0 6px;
-  color: #fff;
+.session-loading-card p { margin: 0; color: #e2e8f0; }
+.session-loading-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(226, 232, 240, .28);
+  border-top-color: #38bdf8;
+  border-radius: 50%;
+  animation: rentnest-spin .8s linear infinite;
 }
+@keyframes rentnest-spin { to { transform: rotate(360deg); } }
 
-.rentnest-chat .chat-message small {
-  color: #cbd5e1;
-  font-size: 11px;
+/* Consistent, working Login / Register tabs. */
+.auth-tabs {
+  display: flex !important;
+  width: 100% !important;
+  max-width: 280px;
+  margin: 0 auto 20px !important;
+  padding: 4px !important;
+  gap: 5px !important;
+  border: 1px solid rgba(255, 255, 255, .14) !important;
+  border-radius: 12px !important;
+  background: rgba(15, 23, 42, .62) !important;
 }
-
-.rentnest-chat .chat-message.mine {
-  align-self: flex-end;
-  background: linear-gradient(135deg, #2563eb, #4f46e5);
-}
-
-.rentnest-chat .chat-message.theirs {
-  align-self: flex-start;
-  background: #334155;
-}
-
-.rentnest-chat .chat-compose {
-  display: flex;
-  gap: 10px;
-  padding-top: 15px;
-  border-top: 1px solid #334155;
-}
-
-.rentnest-chat .chat-compose input {
-  flex: 1;
-  min-width: 0;
-  padding: 13px;
-  color: white;
-  background: #1e293b;
-  border: 1px solid #475569;
-  border-radius: 10px;
-}
-
-.rentnest-chat .chat-compose input::placeholder {
-  color: #94a3b8;
-}
-
-.rentnest-chat .chat-compose button {
-  padding: 11px 22px;
-  color: white;
-  background: linear-gradient(135deg, #0891b2, #2563eb);
-  border: none;
-  border-radius: 10px;
+.auth-tabs button,
+.auth-tabs button.active {
+  flex: 1 1 50% !important;
+  width: auto !important;
+  min-width: 0 !important;
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-radius: 9px !important;
+  box-shadow: none !important;
+  transform: none;
   font-weight: 700;
-  cursor: pointer;
 }
+.auth-tabs button {
+  color: #cbd5e1 !important;
+  background: transparent !important;
+}
+.auth-tabs button.active {
+  color: #fff !important;
+  background: linear-gradient(120deg, #2563eb, #7c3aed, #c026d3) !important;
+  box-shadow: 0 5px 16px rgba(124, 58, 237, .25) !important;
+}
+.auth-box { max-width: 410px; }
 
-.rentnest-chat .chat-compose button:disabled {
-  opacity: .5;
-  cursor: not-allowed;
+/* Dark, readable tenant workspace. */
+.tenant-dashboard {
+  min-height: 100vh;
+  color: #e5edf8;
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(34, 211, 238, .13), transparent 34%),
+    radial-gradient(ellipse at 92% 18%, rgba(129, 140, 248, .13), transparent 34%),
+    linear-gradient(145deg, #0b1224 0%, #101d36 52%, #172554 100%);
 }
+.tenant-dashboard .navbar h1 { color: #f8fafc; }
+.tenant-dashboard .rn-tenant-hero {
+  background: linear-gradient(120deg, rgba(8, 18, 39, .97), rgba(20, 45, 82, .93));
+}
+.tenant-dashboard .tenant-wishlist-section {
+  width: min(1200px, calc(100% - 40px));
+  padding: clamp(16px, 2.5vw, 26px);
+  color: #e5edf8;
+  background: rgba(15, 27, 49, .94);
+  border: 1px solid rgba(148, 163, 184, .2);
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, .2);
+}
+.tenant-dashboard .tenant-wishlist-heading h2,
+.tenant-dashboard .tenant-history-item h3 { color: #f8fafc; }
+.tenant-dashboard .tenant-wishlist-heading p,
+.tenant-dashboard .tenant-wishlist-item p,
+.tenant-dashboard .tenant-history-item p { color: #a9b8ce; }
+.tenant-dashboard .tenant-wishlist-empty { color: #a9b8ce; }
+.tenant-dashboard .tenant-wishlist-item,
+.tenant-dashboard .tenant-history-item {
+  color: #e5edf8;
+  background: #17263f;
+  border: 1px solid rgba(148, 163, 184, .2);
+  border-radius: 14px;
+}
+.tenant-dashboard .tenant-history-message { color: #dbe7f6 !important; }
+.tenant-dashboard .tenant-history-meta {
+  color: #a9b8ce;
+  border-top-color: rgba(148, 163, 184, .18);
+}
+.tenant-dashboard .tenant-panel-back-button {
+  background: #334155 !important;
+  color: #f8fafc !important;
+}
+.tenant-dashboard .chat-panel {
+  color: #e5edf8;
+  background: #101d33;
+  border: 1px solid rgba(148, 163, 184, .22);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .2);
+}
+.tenant-dashboard .chat-header,
+.tenant-dashboard .chat-person,
+.tenant-dashboard .chat-compose { border-color: rgba(148, 163, 184, .2); }
+.tenant-dashboard .chat-thread {
+  color: #e2e8f0;
+  background: #1b2b45;
+  border-color: rgba(148, 163, 184, .2);
+}
+.tenant-dashboard .chat-thread.active {
+  color: #f8fafc;
+  background: #164e63;
+  border-color: #22d3ee;
+}
+.tenant-dashboard .chat-thread small { color: #b6c4d8; }
+.tenant-dashboard .chat-conversation { color: #e5edf8; }
+.tenant-dashboard .chat-message.mine { color: #082f49; background: #a5f3fc; }
+.tenant-dashboard .chat-message.theirs { color: #e2e8f0; background: #263852; }
+.tenant-dashboard .chat-compose input {
+  color: #f8fafc;
+  background: #17263f;
+  border-color: rgba(148, 163, 184, .28);
+}
+.tenant-dashboard .chat-compose input::placeholder { color: #94a3b8; }
 
-.rentnest-chat .chat-error {
-  color: #fca5a5;
-}
-
-.rentnest-chat .chat-empty {
-  margin: auto;
-  color: #cbd5e1;
-  text-align: center;
-}
-
-.rentnest-chat .chat-typing {
-  color: #38bdf8;
-  font-size: 13px;
-}
+/* Prevent dashboard controls from overflowing on phones. */
+.navbar, .nav-right { min-width: 0; }
+.nav-right { flex-wrap: wrap; }
+.property-grid { align-items: stretch; }
+.property-card { min-width: 0; }
+.property-info { min-width: 0; }
+.tenant-panel-heading-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
 @media (max-width: 700px) {
-  .rentnest-chat {
-    width: 96%;
-    padding: 12px;
-    margin: 12px auto;
-  }
-
-  .rentnest-chat .chat-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .rentnest-chat .chat-threads {
-    max-height: 200px;
-    border-right: none;
-    border-bottom: 1px solid #334155;
-  }
-
-  .rentnest-chat .chat-messages {
-    min-height: 250px;
-  }
-
-  .rentnest-chat .chat-message {
-    max-width: 90%;
-  }
-
-  .rentnest-chat .chat-heading {
-    align-items: flex-start;
-    flex-direction: column;
-  }
+  .tenant-dashboard .tenant-wishlist-section { width: calc(100% - 24px); margin: 14px auto; }
+  .tenant-dashboard .tenant-wishlist-heading { align-items: flex-start; }
+  .tenant-panel-heading-actions { width: 100%; }
+  .tenant-panel-heading-actions button { flex: 1 1 auto; }
+  .tenant-dashboard .chat-panel { margin: 12px; padding: 14px; }
 }
